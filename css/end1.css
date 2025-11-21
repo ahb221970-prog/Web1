@@ -1,0 +1,80 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.end1 {
+width: 1488px;
+height: 40px;
+background-color: rgb(255, 255, 255);
+margin-left: 15px ;
+
+}
+.return1 {
+    border: 1px solid black;
+    margin-left: 5px;
+position: relative;
+    width: 137.32px;
+    height: 40px;
+    pad: 8px 16px
+      ;
+      background-color: rgb(255, 255, 255);
+      border-radius: 7px    ;
+svg {
+margin-top: 9px;
+opacity: 50%;
+
+}
+
+p {
+position: absolute;
+top: 11px;
+left: 40px;
+ font-family:yekan ;
+ font-size: 12px;
+}
+}
+
+
+.returntosvg {
+ width: 137.32px;
+    height: 40px;
+svg {
+opacity: 100%;
+width: 190px;
+position: absolute;
+top: -10px;
+right: -1360px;
+}
+
+
+}
+
+
+
+
+.billendp {
+
+width: 
+100px;
+height: 100%;
+
+
+.billendchild {
+width: 100px;
+height: 500px;
+img {
+width: 1690px;
+height: 200px;
+
+
+}
+
+
+
+}
+
+
+
+}

@@ -1,0 +1,109 @@
+.magpa{
+    width: 100%;
+    height: 65.6px;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .magchild {
+width: 1336px;
+height: 65.6px;
+
+display: flex;
+align-items: center;
+
+  .magchildbox {
+width: 169.79px;
+height: 26.03px;
+
+display: flex;
+justify-content: center;
+align-items: center;
+position: relative;
+span{
+    width: 151.79px;
+    height: 26.03px;
+    color:#1cadbd;
+position: absolute;
+top: 7px;
+right: -5px;
+  font-family:yekan ;
+  font-size: 15px;
+}
+svg {
+width: 18px;
+height: 18px;
+position: absolute;
+left: 0px;
+}
+
+
+  }
+
+
+    }
+
+
+
+
+}
+
+
+
+
+.magbillpa {
+width: 100%;
+height: 279.18px;
+
+display: flex;
+justify-content: center;
+align-items: center;
+ .magbillchild {
+width: 1336px;
+height: 279.18px;
+
+display: flex;
+justify-content: center;
+align-items: center;
+   .magbillchild1 {
+width: 325px;
+height: 279.18px;
+
+border: 1px solid rgb(186, 181, 181);
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+border-radius: 10px;
+        img {
+width: 325px;
+height: 201.35px;
+margin-top: -8px;
+border-radius: 10px;
+        }
+
+.magbillchild1text {
+
+width: 323.22px;
+height: 52.06px;
+display: flex;
+justify-content: right;
+position: relative;
+p {
+width: inherit;
+height: inherit;
+font-size: 12px;
+ font-family:yekan ;
+position: absolute;
+left: 30px;
+
+}
+
+
+}
+   }
+
+ }
+
+
+}

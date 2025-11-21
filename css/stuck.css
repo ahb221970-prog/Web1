@@ -1,0 +1,86 @@
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+
+
+}
+
+
+.stuckp {
+    top: 750px;
+    
+    
+
+position: fixed;
+z-index: 9999999999;
+width: 272.11px;
+height: 52.25px;
+background-color: rgb(25, 134, 13);
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 25px;
+.stuckpsvg {
+width:28px ;
+height: 60.2px;
+svg {
+width: inherit;
+height: inherit;
+fill: white;
+
+}
+
+
+}
+
+.stuckph1 {
+
+width: 142px;
+height: 32.25px;
+background-color: rgba(0, 0, 255, 0);
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+.stuckph1line {
+width: 3px;
+height: 16px;
+background-color: rgb(101, 154, 15);
+
+
+
+}
+h1 {
+width: inherit;
+height: inherit;
+color: white;
+    font-family:yekan ;
+text-align: center;
+margin-top: 10px;
+}
+span {
+width: inherit;
+height: inherit;
+color: white;
+
+    font-family:yekan ;
+
+
+}
+
+}
+
+.stuckspan {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+width: inherit;
+height: inherit;
+color: white;
+   font-family:yekan ;
+
+
+}
+
+}

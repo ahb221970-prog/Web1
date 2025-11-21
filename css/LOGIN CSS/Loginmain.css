@@ -1,0 +1,170 @@
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+
+
+}
+
+.LoginBC {
+width: 100%;
+height: 742.4px;
+background-color: rgba(222, 184, 135, 0);
+display: flex;
+justify-content: center;
+align-items: center;
+
+
+
+}
+
+
+.Loginp {
+width: 400px;
+height: 380.41px;
+background-color: rgb(255, 255, 255);
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+border-radius: 16px;
+border: #81858b solid 1px;
+}
+
+
+
+.Loginheader {
+width: 334.4px;
+height: 16.91px;
+background-color: rgba(95, 158, 160, 0);
+display: flex;
+justify-content: center;
+align-items: center;
+position: relative;
+img {
+width: 110px;
+height: 16.91px;
+}
+  svg {
+
+width: 24px;
+height: 24px;
+position: absolute;
+right: 0;
+
+  }
+
+
+}
+
+
+
+.Loginwrapper {
+width: 334px;
+height: 233.9px;
+background-color: rgba(128, 255, 0, 0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+position: relative;
+    h1{
+width: 334.4px;
+height: 24px;
+font-size: 16px;
+direction: rtl;
+  font-family:yekan ;
+  margin-bottom: 20px;
+}
+
+p {
+width: 334.4px;
+height: 26.04px;
+    color: #81858b;
+     font-family:yekan ;
+     transform: translateY(-50px);
+span {
+width: 214.59px;
+height: 16.8px;
+font-size: 12px;
+color: #81858b;
+ font-family:yekan ;
+position: absolute;
+
+}
+
+
+
+
+}
+
+
+.Logininput {
+width: 334.4px;
+height: 48px;
+transform: translateY(-70px);
+input {
+width: inherit;
+height: inherit;
+background-color: white;
+border-radius: 10px;
+border: #81858b solid 2px;
+
+}
+
+
+}
+
+.loginbuttonp {
+width: 334.4px;
+height: 64px;
+background-color: rgba(137, 43, 226, 0);
+   .loginbuttonchild {
+width: 334.4px;
+height: 48px;
+background-color: #EF4056;
+transform: translateY(16px);
+border-radius: 10px;
+display: flex;
+align-items: center;
+justify-content: center;
+button {
+width: inherit;
+height: inherit;
+border-radius: inherit;
+background-color: #EF4056;
+color: white;
+font-family:yekan ;
+
+
+}
+
+}
+
+}
+p {
+width: 334.4px;
+height: 23.86px;
+color: #81858b;
+direction: rtl;
+font-size: 11px;
+transform: translateY(10px);
+
+
+}
+a {
+width: 71.59px;
+height: 23.86px;
+color: #008eb2;
+direction: rtl;
+text-decoration: none;
+}
+
+}
+
+.Logininput input::placeholder {
+font-family:yekan ;
+text-align: right;
+margin-right: 10px;
+
+}

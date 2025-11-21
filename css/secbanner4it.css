@@ -1,0 +1,122 @@
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+
+}
+
+
+.scb2 {
+background-color: rgb(255, 255, 255);
+width: 96.25vw;
+display: flex;
+justify-content: center;
+height: 119.72px;
+padding: 0px 16px;
+}
+.scb2child{
+background-color    : rgb(255, 255, 255);
+width: 1208px;
+height: 119.72px;
+display: flex;
+justify-content: center;
+margin: auto;
+position: relative;
+gap: 23px;
+}
+
+.scbcards2 {
+width: 82px;
+height: 103.72px;
+background-color: rgb(255, 255, 255)  ;
+margin-top: 10px;
+flex-flow: wrap;
+display: flex;
+justify-content: center;
+
+img{
+width: 52px;
+height: 52px;
+
+}
+}
+.scbcards2svg {
+width: 52px;
+height: 52px;
+background-color: rgb(240, 240, 240);
+border-radius: 50%;
+display: flex;
+justify-content: center;
+overflow: visible;
+}
+
+.scbcards2svg svg {
+margin-left: 5px;
+margin-top: 5px;
+opacity: 30%;
+
+
+}
+.scbcards2svg input[type='radio'] {
+display: none;
+
+}
+.scbcards2svg label[for="show"] {
+ display: block;
+ width: 60px;
+ height: 40px;
+ text-align: center;
+ line-height: 40px;
+background-color: rgb(240, 240, 240);
+ color: aliceblue;
+ text-transform: capitalize;
+ margin: 10px;
+overflow: hidden;
+z-index: 10px;
+}
+.scbcards2svgclose {
+ background-color: blue;
+margin: 0 auto;
+display: none;
+z-index: 10px;
+text-align: center;
+display: flex;
+flex-wrap: wrap;
+
+
+label[for="close"] {
+display: block;
+width: 40px;
+height: 40px;
+background-color: rgb(208, 208, 208);
+text-align: center;
+line-height: 40px;
+font-size: 30px;
+font-weight: bolder;
+
+
+
+}
+
+}
+
+#show:checked ~ .scbcards2svgclose {
+display: block;
+
+}
+
+#close:checked ~ .scbcards2svgclose{
+
+display: none;
+
+}
+
+
+.scbcards2 span {
+opacity: 50%;
+font-family: yekan;
+font-size: 10px
+
+
+
+}

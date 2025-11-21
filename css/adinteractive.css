@@ -1,0 +1,186 @@
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+
+
+}
+
+.adinteraparent {
+height: 110px;
+width: 100%;
+
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+
+}
+
+
+.adinterachild {
+    width: 1336px;
+    height: 110px;
+    background-color: rgb(192, 193, 193);
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 100px;
+border-radius: 20px;
+}
+
+.adinteraleftside {
+width: 636.67px;
+height: 74px;
+
+display: flex;
+align-items: left;
+justify-content: left;
+.iep {
+
+width: 144.68px;
+height: 74.04px;
+position: absolute;
+.iepchild {
+width: 144.68px;
+height: 50.04px;
+background-color: rgb(255, 255, 255);
+border-radius: 35px;
+margin-top: 12px;
+display: flex;
+flex-flow: row;
+justify-content: center;
+align-items: center;
+gap: 20px;
+p {
+color: rgb(16, 165, 16);
+  font-family: farsinum;
+font-size: 18px;
+}
+svg {
+fill:  rgb(16, 165, 16);
+
+    
+}
+}
+}
+.productparent {
+    width: 492px;
+    height: 74px;
+  
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: left;
+margin-left: 145px;
+
+
+.productshape {
+width: 74px;
+height: 74px;
+border-radius: 50%;
+
+ display: flex;
+gap: 15px;
+margin-right: 400px;
+
+img {
+background-position: center;
+ width: inherit;
+ height: inherit;
+border-radius: inherit;
+object-fit: cover;
+
+
+}
+
+}
+
+
+
+}
+
+
+}
+
+
+.prsale {
+width: 34px;
+height: 20px;
+background-color: rgb(250, 19, 19);
+z-index: 10px;
+margin-top:60px;
+position: absolute;
+border-radius: 10px;
+display: flex;
+justify-content: center ;
+
+p{
+color: white;
+  font-family: farsinum;
+font-size: 20px;
+margin-top: -4px;
+
+}
+
+
+
+right: 225px;
+
+}
+.prsale:nth-child(1) {right: 1130px;}
+.prsale:nth-child(2) {right: 1045px;}
+.prsale:nth-child(3) {right: 955px;}
+.prsale:nth-child(4) {right: 870px;}
+.prsale:nth-child(5) {right: 775px;}
+.prsale:nth-child(6) {right: 690px;}
+ 
+
+
+.adinterarightside {
+width: 465.55px;
+height: 62px;
+
+display: flex;
+flex-wrap: wrap;
+.adinterarightside1 {
+width: 356px;
+ height: 62px;
+ 
+margin-left: 110px;
+display: flex;
+justify-content: center;
+align-items: center;
+.adinterarightside1svg {
+
+
+  
+}
+.adinterarightside1img {
+margin-left: 10px;
+
+
+
+}
+
+
+
+}
+.adinterarightsidechild2 {
+background-color: rgb(70, 175, 44);
+width: 108.85px;
+height: 28px;
+border-radius: 15px;
+display: flex;
+align-items: center;
+justify-content: center;
+p {
+color: white;
+ font-family: yekan;
+ font-family: farsinum;
+}
+
+}
+
+
+}

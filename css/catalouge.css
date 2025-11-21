@@ -1,0 +1,31 @@
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+
+
+}
+
+.catalougeparent {
+background-color: blue;
+width: 100%;
+height: 464.1px;
+display: flex;
+justify-content: center;
+align-items: center;
+.catalougechild{
+background-color: blueviolet;
+width: 1136px;
+height: 464.1px;
+
+
+
+
+}
+
+
+}
+
+
+
+
